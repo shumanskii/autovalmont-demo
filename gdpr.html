@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 
 </head>
@@ -19,12 +19,12 @@
 <a class="skip" href="#obsah">Přejít na obsah</a>
 <div class="topbar"><div class="wrap">
 <span><strong>Otevírací doba:</strong> Po až pá 7:00 - 12:00 a 13:00 - 16:00</span>
-<span><a href="tel:+420272769777">tel: +420 272 769 777</a> · <a href="tel:+420721014610">mobil: +420 721 014 610</a></span>
+<span><a href="tel:+420272769777">tel: +420 272 769 777</a> · <a href="tel:+420721014610">mobil: +420 721 014 610</a> · <a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a></span>
 </div></div>
 <header class="site-header"><div class="wrap">
 <a class="logo" href="index.html" aria-label="Autovalmont – úvod"><i></i>Auto<span>valmont</span></a>
 <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
-<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="index.html">úvod</a><a href="servis.html">Servis</a><a href="programy.html">programy</a><a href="sluzby.html">služby</a><a href="prodej.html">prodej</a><a class="btn" href="index.html#objednavka" style="color:#fff;padding:10px 20px;font-size:16px">Objednat se</a></nav>
+<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="index.html">úvod</a><div class="has-sub"><a href="servis.html">Servis</a><ul class="sub"><li><a href="bezne-opravy.html">Běžné opravy všech vozů</a></li><li><a href="rychloservis.html">Rychloservis</a></li><li><a href="klimatizace.html">Servis a plnění klimatizací</a></li><li><a href="opravy-po-havarii.html">Opravy vozidel po havárii</a></li><li><a href="pneuservis.html">Pneuservis</a></li><li><a href="emisni-stanice.html">Emisní stanice</a></li><li><a href="stk.html">STK</a></li><li><a href="pojistovna.html">Pojišťovna</a></li><li><a href="myti-a-cisteni.html">Mytí a čištění</a></li><li><a href="vychova-ucnu.html">Výchova učňů</a></li></ul></div><a href="cenik.html">Ceník</a><a href="programy.html">programy</a><a href="prodej.html">prodej</a><a href="kontakt.html">Kontakt</a><a class="btn" href="kontakt.html#objednavka" style="color:#fff;padding:10px 20px;font-size:16px;border-bottom:2px solid var(--red)">Objednat se</a></nav>
 </div></header>
 <main id="obsah">
 <section class="page-head"><div class="wrap">
@@ -33,11 +33,11 @@
 </div></section>
 <div class="checker"></div>
 <section class="section"><div class="wrap prose">
-<div class="placeholder"><strong>Doplnit:</strong> původní text „Informace o zpracování osobních údajů“ ze stránky autovalmont.cz sem zkopírujte beze změny. Tento odkaz je na stránkách původně ve spodní liště.</div>
+<div class="placeholder"><strong>Doplnit:</strong> původní text „Informace o zpracování osobních údajů“ z autovalmont.cz sem vložte beze změny.</div>
 <p>VALMONT s.r.o., Před skalkami I/142, 106 00 Praha 10, Záběhlice · <a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a></p>
 </div></section>
 </main>
-<footer class="footer" id="kontakt">
+<footer class="footer" id="kontakt-paticka">
 <div class="wrap cols">
 <div>
 <h3>Adresa</h3>
@@ -78,7 +78,13 @@ fax: +420 272 769 392<br>
 <a href="gdpr.html">Informace o zpracování osobních údajů</a>
 </div></div>
 </footer>
-<div class="callbar"><a href="tel:+420721014610">Zavolat</a><a href="index.html#objednavka" style="background:#15151A">Objednat se</a></div>
+<div class="legend-box" role="region" aria-label="Legenda ukázky">
+<b>Ukázka nového webu</b>
+<span class="k1">■ černě: původní text z autovalmont.cz</span><br>
+<span class="k2">■ modře kurzívou: doplněný návrh textu</span>
+<button type="button" id="toggle-add">Skrýt doplněný text</button>
+</div>
+<div class="callbar"><a href="tel:+420721014610">Zavolat</a><a href="kontakt.html#objednavka" style="background:#15151A">Objednat se</a></div>
 <script src="js/main.js"></script>
 </body>
 </html>

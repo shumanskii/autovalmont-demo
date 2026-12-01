@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt | Autovalmont</title>
+<meta name="description" content="Kontakt, adresa a mapa – Autovalmont, Před skalkami I/142, Praha 10, Záběhlice.">
+<meta property="og:title" content="Kontakt | Autovalmont">
+<meta property="og:description" content="Kontakt, adresa a mapa – Autovalmont, Před skalkami I/142, Praha 10, Záběhlice.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+<div class="topbar"><div class="wrap">
+<span><strong>Otevírací doba:</strong> Po až pá 7:00 - 12:00 a 13:00 - 16:00</span>
+<span><a href="tel:+420272769777">tel: +420 272 769 777</a> · <a href="tel:+420721014610">mobil: +420 721 014 610</a> · <a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a></span>
+</div></div>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html" aria-label="Autovalmont – úvod"><i></i>Auto<span>valmont</span></a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="index.html">úvod</a><div class="has-sub"><a href="servis.html">Servis</a><ul class="sub"><li><a href="bezne-opravy.html">Běžné opravy všech vozů</a></li><li><a href="rychloservis.html">Rychloservis</a></li><li><a href="klimatizace.html">Servis a plnění klimatizací</a></li><li><a href="opravy-po-havarii.html">Opravy vozidel po havárii</a></li><li><a href="pneuservis.html">Pneuservis</a></li><li><a href="emisni-stanice.html">Emisní stanice</a></li><li><a href="stk.html">STK</a></li><li><a href="pojistovna.html">Pojišťovna</a></li><li><a href="myti-a-cisteni.html">Mytí a čištění</a></li><li><a href="vychova-ucnu.html">Výchova učňů</a></li></ul></div><a href="cenik.html">Ceník</a><a href="programy.html">programy</a><a href="prodej.html">prodej</a><a href="kontakt.html" aria-current="page">Kontakt</a><a class="btn" href="kontakt.html#objednavka" style="color:#fff;padding:10px 20px;font-size:16px;border-bottom:2px solid var(--red)">Objednat se</a></nav>
+</div></header>
+<main id="obsah">
+<section class="page-head"><div class="wrap">
+<div class="crumbs"><a href="index.html">úvod</a> / Kontakt</div>
+<h1>Kontakt</h1><p class="add">Zavolejte, napište nebo vyplňte žádost o termín.</p>
+</div></section>
+<div class="checker"></div>
+<section class="section"><div class="wrap two" style="gap:48px">
+<div class="col" id="objednavka" style="scroll-margin-top:90px;flex:0 1 480px"><form class="form-card" id="request-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-endpoint="https://formspree.io/f/YOUR_FORM_ID" novalidate>
+<h2>Objednat se</h2>
+<p class="sub">Vyplňte krátkou žádost, ozveme se a domluvíme termín.</p>
+<div class="hp" aria-hidden="true"><label>Nevyplňujte <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<div class="row2">
+<div class="field"><label for="f-jmeno">Jméno *</label><input id="f-jmeno" name="jmeno" type="text" autocomplete="name" required></div>
+<div class="field"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required></div>
+</div>
+<div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+<div class="row2">
+<div class="field"><label for="f-vuz">Značka a model vozu *</label><input id="f-vuz" name="vuz" type="text" required></div>
+<div class="field"><label for="f-spz">SPZ</label><input id="f-spz" name="spz" type="text"></div>
+</div>
+<div class="field"><label for="f-sluzba">Služba *</label>
+<select id="f-sluzba" name="sluzba" required>
+<option value="">Vyberte…</option>
+<option>Běžné opravy všech vozů</option><option>Rychloservis</option><option>Servis a plnění klimatizací</option><option>Opravy vozidel po havárii</option><option>Pneuservis</option><option>Emisní stanice</option><option>STK</option><option>Pojišťovna</option><option>Mytí a čištění</option><option>Výchova učňů</option>
+<option>Jiné</option>
+</select></div>
+<div class="row2">
+<div class="field"><label for="f-program">Program</label>
+<select id="f-program" name="program"><option value="">Nevím / nezáleží</option><option>Minimum</option><option>Standard</option><option>Deluxe</option></select></div>
+<div class="field"><label for="f-termin">Termín</label><input id="f-termin" name="termin" type="date"></div>
+</div>
+<div class="field"><label for="f-zprava">Zpráva</label><textarea id="f-zprava" name="zprava"></textarea></div>
+<label class="check"><input type="checkbox" name="souhlas" required><span>Souhlasím se zpracováním osobních údajů. <a href="gdpr.html">Informace o zpracování osobních údajů</a></span></label>
+<button class="btn block" type="submit">Odeslat žádost</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
+</form></div>
+<div class="col">
+<h2 class="h2 sm">Adresa</h2>
+<div class="addr">VALMONT s.r.o.<br>Před skalkami I/142<br>106 00 Praha 10, Záběhlice</div>
+<div class="contact-list">
+<a href="tel:+420272769777">tel: +420 272 769 777</a>
+<a href="tel:+420721014610"><strong>mobil: +420 721 014 610</strong></a>
+<span>fax: +420 272 769 392</span>
+<a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a>
+<a href="mailto:dilna@autovalmont.cz">dilna@autovalmont.cz</a>
+</div>
+<div class="hours"><small>Otevírací doba</small><strong>Po až pá 7:00 - 12:00 a 13:00 - 16:00</strong></div>
+<iframe class="map" style="height:300px" title="Mapa – Autovalmont" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=P%C5%99ed+skalkami+I%2F142%2C+106+00+Praha+10+Z%C3%A1b%C4%9Bhlice&hl=cs&z=16&output=embed"></iframe>
+<p style="margin-top:12px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=P%C5%99ed+skalkami+I%2F142%2C+106+00+Praha+10+Z%C3%A1b%C4%9Bhlice" target="_blank" rel="noopener">Zvětšit mapu</a></p>
+</div>
+</div></section>
+<section class="section alt"><div class="wrap find">
+<div class="pic">
+<h2 class="h2 sm add">Jak se k nám dostanete</h2>
+<div class="pinwrap"><img src="images/vchod-a-vrata.jpg" alt="Vchod pro návštěvníky vlevo a vjezd do servisu vpravo" loading="lazy"><span class="pin a" aria-hidden="true">1</span><span class="pin b" aria-hidden="true">2</span></div>
+<div class="legend add"><div><span style="background:#D4261C">1</span><b>Vchod pro návštěvníky<small>dveře vlevo</small></b></div><div><span style="background:#15151A">2</span><b>Vjezd do servisu<small>vrata vpravo, sem zajíždějí vozy</small></b></div></div>
+</div>
+<div class="info"><h2 class="h2 sm">Pracovní příležitosti</h2>
+<p><strong>Nábor těchto profesí</strong></p>
+<ul class="jobs"><li>automechanik</li><li>autoklempíř</li><li>autoelektrikář</li><li>samostatná účetní</li></ul></div>
+</div></section>
+</main>
+<footer class="footer" id="kontakt-paticka">
+<div class="wrap cols">
+<div>
+<h3>Adresa</h3>
+<p>VALMONT s.r.o.<br>Před skalkami I/142<br>106 00 Praha 10, Záběhlice<br>
+tel: <a href="tel:+420272769777">+420 272 769 777</a><br>
+<span class="bold">mobil: <a href="tel:+420721014610">+420 721 014 610</a></span><br>
+fax: +420 272 769 392<br>
+<a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a><br>
+<a href="mailto:dilna@autovalmont.cz">dilna@autovalmont.cz</a></p>
+<p><strong style="color:#F3EEE4">Otevírací doba</strong><br>Po až pá 7:00 - 12:00 a 13:00 - 16:00</p>
+</div>
+<div>
+<h3>Akce</h3>
+<p class="bold">Měření emisí</p>
+<ul>
+<li>Benzín <strong class="bold">650,-</strong> Kč</li>
+<li>Benzín + LPG <strong class="bold">950,-</strong> Kč</li>
+<li>Benzín + El <strong class="bold">950,-</strong> Kč</li>
+<li>Diesel <strong class="bold">950,-</strong> Kč</li>
+</ul>
+<div class="em-row"><img src="images/emise-logo.png" alt="Emisní stanice" width="60" height="60"></div>
+</div>
+<div>
+<h3>Pracovní příležitosti</h3>
+<p class="bold">Nábor těchto profesí</p>
+<ul>
+<li>automechanik</li><li>autoklempíř</li><li>autoelektrikář</li><li>samostatná účetní</li>
+</ul>
+</div>
+<div>
+<h3>Mapa</h3>
+<iframe class="map" title="Mapa – Autovalmont, Před skalkami I/142, Praha 10" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=P%C5%99ed+skalkami+I%2F142%2C+106+00+Praha+10+Z%C3%A1b%C4%9Bhlice&hl=cs&z=16&output=embed"></iframe>
+<p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=P%C5%99ed+skalkami+I%2F142%2C+106+00+Praha+10+Z%C3%A1b%C4%9Bhlice" target="_blank" rel="noopener">Zvětšit mapu</a></p>
+</div>
+</div>
+<div class="legal"><div class="wrap">
+<span>VALMONT s.r.o. · Autovalmont</span>
+<a href="gdpr.html">Informace o zpracování osobních údajů</a>
+</div></div>
+</footer>
+<div class="legend-box" role="region" aria-label="Legenda ukázky">
+<b>Ukázka nového webu</b>
+<span class="k1">■ černě: původní text z autovalmont.cz</span><br>
+<span class="k2">■ modře kurzívou: doplněný návrh textu</span>
+<button type="button" id="toggle-add">Skrýt doplněný text</button>
+</div>
+<div class="callbar"><a href="tel:+420721014610">Zavolat</a><a href="kontakt.html#objednavka" style="background:#15151A">Objednat se</a></div>
+<script src="js/main.js"></script>
+</body>
+</html>

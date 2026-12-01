@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoRepair","name":"Autovalmont","description":"Autovalmont je autoservis s dlouholetou tradicí a velkým množstvím spokojených klientů.","telephone":"+420272769777","email":"info@autovalmont.cz","address":{"@type":"PostalAddress","streetAddress":"Před skalkami I/142","postalCode":"106 00","addressLocality":"Praha 10, Záběhlice","addressCountry":"CZ"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"13:00","closes":"16:00"}]}
@@ -21,12 +21,12 @@
 <a class="skip" href="#obsah">Přejít na obsah</a>
 <div class="topbar"><div class="wrap">
 <span><strong>Otevírací doba:</strong> Po až pá 7:00 - 12:00 a 13:00 - 16:00</span>
-<span><a href="tel:+420272769777">tel: +420 272 769 777</a> · <a href="tel:+420721014610">mobil: +420 721 014 610</a></span>
+<span><a href="tel:+420272769777">tel: +420 272 769 777</a> · <a href="tel:+420721014610">mobil: +420 721 014 610</a> · <a href="mailto:info@autovalmont.cz">info@autovalmont.cz</a></span>
 </div></div>
 <header class="site-header"><div class="wrap">
 <a class="logo" href="index.html" aria-label="Autovalmont – úvod"><i></i>Auto<span>valmont</span></a>
 <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
-<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="index.html" aria-current="page">úvod</a><a href="servis.html">Servis</a><a href="programy.html">programy</a><a href="sluzby.html">služby</a><a href="prodej.html">prodej</a><a class="btn" href="index.html#objednavka" style="color:#fff;padding:10px 20px;font-size:16px">Objednat se</a></nav>
+<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="index.html" aria-current="page">úvod</a><div class="has-sub"><a href="servis.html">Servis</a><ul class="sub"><li><a href="bezne-opravy.html">Běžné opravy všech vozů</a></li><li><a href="rychloservis.html">Rychloservis</a></li><li><a href="klimatizace.html">Servis a plnění klimatizací</a></li><li><a href="opravy-po-havarii.html">Opravy vozidel po havárii</a></li><li><a href="pneuservis.html">Pneuservis</a></li><li><a href="emisni-stanice.html">Emisní stanice</a></li><li><a href="stk.html">STK</a></li><li><a href="pojistovna.html">Pojišťovna</a></li><li><a href="myti-a-cisteni.html">Mytí a čištění</a></li><li><a href="vychova-ucnu.html">Výchova učňů</a></li></ul></div><a href="cenik.html">Ceník</a><a href="programy.html">programy</a><a href="prodej.html">prodej</a><a href="kontakt.html">Kontakt</a><a class="btn" href="kontakt.html#objednavka" style="color:#fff;padding:10px 20px;font-size:16px;border-bottom:2px solid var(--red)">Objednat se</a></nav>
 </div></header>
 <main id="obsah">
 <section class="hero"><div class="wrap">
@@ -60,14 +60,7 @@
 <div class="field"><label for="f-sluzba">Služba *</label>
 <select id="f-sluzba" name="sluzba" required>
 <option value="">Vyberte…</option>
-<option>Běžné opravy všech vozů</option>
-<option>Výměny olejů, filtrů, brzdových komponentů - rychloservis</option>
-<option>Servis a plnění klimatizací</option>
-<option>Opravy vozidel po havárii</option>
-<option>Pneuservis</option>
-<option>Měření emisí</option>
-<option>STK</option>
-<option>Mytí a čištění</option>
+<option>Běžné opravy všech vozů</option><option>Rychloservis</option><option>Servis a plnění klimatizací</option><option>Opravy vozidel po havárii</option><option>Pneuservis</option><option>Emisní stanice</option><option>STK</option><option>Pojišťovna</option><option>Mytí a čištění</option><option>Výchova učňů</option>
 <option>Jiné</option>
 </select></div>
 <div class="row2">
@@ -84,6 +77,13 @@
 <div class="checker"></div>
 
 <section class="section">
+<div class="wrap">
+<h2 class="h2 add">Co u nás opravíme a zařídíme</h2>
+<div class="tiles"><a class="tile" href="bezne-opravy.html"><img src="images/motor.jpg" alt="Motor vozidla" loading="lazy"><span>Běžné opravy všech vozů</span></a><a class="tile" href="rychloservis.html"><img src="images/brzda.jpg" alt="Brzdové komponenty" loading="lazy"><span>Rychloservis</span></a><a class="tile" href="klimatizace.html"><img src="images/kolo.jpg" alt="Detail kola" loading="lazy"><span>Servis a plnění klimatizací</span></a><a class="tile" href="opravy-po-havarii.html"><img src="images/blatnik.jpg" alt="Lakovaný blatník" loading="lazy"><span>Opravy vozidel po havárii</span></a><a class="tile" href="pneuservis.html"><img src="images/pneu.jpg" alt="Dezén pneumatiky" loading="lazy"><span>Pneuservis</span></a><a class="tile" href="emisni-stanice.html"><img src="images/turbo.jpg" alt="Turbodmychadlo" loading="lazy"><span>Emisní stanice</span></a><a class="tile" href="stk.html"><img src="images/ozubene-kolo.jpg" alt="Ozubené kolo" loading="lazy"><span>STK</span></a><a class="tile" href="pojistovna.html"><img src="images/servis-ulice.jpg" alt="Autoservis Autovalmont" loading="lazy"><span>Pojišťovna</span></a><a class="tile" href="myti-a-cisteni.html"><img src="images/svetlo-3.jpg" alt="Lesklý světlomet" loading="lazy"><span>Mytí a čištění</span></a><a class="tile" href="vychova-ucnu.html"><img src="images/klic.jpg" alt="Klíč" loading="lazy"><span>Výchova učňů</span></a></div>
+</div>
+</section>
+
+<section class="section alt">
 <div class="wrap two">
 <div class="col">
 <h2 class="h2">Autovalmont</h2>
@@ -91,22 +91,20 @@
 <p><strong>Autovalmont</strong> je autoservis s dlouholetou tradicí a velkým množstvím spokojených klientů.</p>
 <div class="hours"><small>Otevírací doba</small><strong>Po až pá 7:00 - 12:00 a 13:00 - 16:00</strong></div>
 <p>Nabízíme kompletní péči o zákazníka. V neposlední řadě měření emisí na špičkových měřících přístrojích, diagnostiku el. systémů, klempířské práce i rovnání na značkovém rovnacím zařízení, lakování, přesklívání i lepených oken, zprostředkování STK i likvidace pojistných událostí.</p>
-<p>Podrobnosti najdete v sekci <a href="sluzby.html"><strong>služby</strong></a>. V sekci <a href="programy.html"><strong>programy</strong></a> si můžete vybrat speciální péči o Vaše vozidlo. <a href="servis.html"><strong>Servis</strong></a> popisuje velký rozsah naší opravárenské činnosti.</p>
+<p>Podrobnosti najdete v sekci <a href="servis.html"><strong>služby</strong></a>. V sekci <a href="programy.html"><strong>programy</strong></a> si můžete vybrat speciální péči o Vaše vozidlo. <a href="servis.html"><strong>Servis</strong></a> popisuje velký rozsah naší opravárenské činnosti.</p>
 <p>Těšíme se na Vaší návštěvu.</p>
 <p class="sign">Tým Autovalmont</p>
 </div>
 <div class="col">
 <img src="images/servis-ulice.jpg" alt="Autoservis Autovalmont z ulice" width="425" height="240" style="width:100%;border-radius:6px;box-shadow:0 3px 14px rgba(0,0,0,.18)">
 <div class="strip" style="margin-top:16px">
-<img src="images/kolo.jpg" alt="Litý disk kola" width="305" height="346" loading="lazy">
-<img src="images/turbo.jpg" alt="Turbodmychadlo" width="301" height="337" loading="lazy">
-<img src="images/brzda.jpg" alt="Brzdové komponenty" width="303" height="346" loading="lazy">
+<img src="images/kolo.jpg" alt="Litý disk kola" loading="lazy"><img src="images/turbo.jpg" alt="Turbodmychadlo" loading="lazy"><img src="images/brzda.jpg" alt="Brzdové komponenty" loading="lazy">
 </div>
 </div>
 </div>
 </section>
 
-<section class="section alt">
+<section class="section">
 <div class="wrap">
 <h2 class="h2">Akce – Měření emisí</h2>
 <div class="emise"><img src="images/emise-logo.png" alt="Emisní stanice" width="64" height="64"><p style="margin:0;flex:1 1 300px">Emisní stanice je vybavena nejmodernějším zařízením, které splňuje podmínky pro měření emisí benzínových, dieselových, LPG a hybridních motorů všech značek, i diagnostiku řídících jednotek, ABS, převodovek a airbagů.</p></div>
@@ -116,32 +114,21 @@
 <div class="price"><small>Benzín + El</small><b>950,- Kč</b></div>
 <div class="price"><small>Diesel</small><b>950,- Kč</b></div>
 </div>
-</div>
-</section>
-
-<section class="section">
-<div class="wrap">
-<h2 class="h2">Servis · Programy · Služby</h2>
-<p class="lede">Podrobnosti najdete v sekci služby. V sekci programy si můžete vybrat speciální péči o Vaše vozidlo. Servis popisuje velký rozsah naší opravárenské činnosti.</p>
-<div class="cards">
-<div class="card red"><span class="num">01</span><h3>Servis</h3><p>Běžné opravy všech vozů, opravy vozidel po havárii, pneuservis, emisní stanice, mytí a čištění.</p><a class="more" href="servis.html">Servis →</a></div>
-<div class="card"><span class="num">02</span><h3>Programy</h3><p>Minimum, Standard, Deluxe.</p><a class="more" href="programy.html">Programy →</a></div>
-<div class="card"><span class="num">03</span><h3>Služby</h3><p>STK, pojišťovna, výchova učňů.</p><a class="more" href="sluzby.html">Služby →</a></div>
-</div>
+<p style="margin-top:18px"><a class="btn dark" href="cenik.html">Celý ceník</a></p>
 </div>
 </section>
 
 <section class="section dark">
 <div class="wrap find">
 <div class="pic">
-<h2 class="h2" style="margin-bottom:22px">Adresa</h2>
+<h2 class="h2 add" style="margin-bottom:22px">Jak se k nám dostanete</h2>
 <div class="pinwrap">
-<img src="images/vchod-a-vrata.jpg" alt="Vchod pro návštěvníky vlevo a vjezd do servisu vpravo" width="946" height="565" loading="lazy">
+<img src="images/vchod-a-vrata.jpg" alt="Vchod pro návštěvníky vlevo a vjezd do servisu vpravo" loading="lazy">
 <span class="pin a" aria-hidden="true">1</span><span class="pin b" aria-hidden="true">2</span>
 </div>
-<div class="legend">
+<div class="legend add">
 <div><span style="background:#D4261C">1</span><b>Vchod pro návštěvníky<small>dveře vlevo</small></b></div>
-<div><span style="background:#fff;color:#15151A">2</span><b>Vjezd do servisu<small>vrata vpravo</small></b></div>
+<div><span style="background:#fff;color:#15151A">2</span><b>Vjezd do servisu<small>vrata vpravo, sem zajíždějí vozy</small></b></div>
 </div>
 </div>
 <div class="info">
@@ -168,11 +155,11 @@
 <section class="cta"><div class="wrap">
 <h2>Těšíme se na Vaší návštěvu</h2>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
-<a class="btn" href="index.html#objednavka">Objednat se</a>
+<a class="btn" href="kontakt.html#objednavka">Objednat se</a>
 <a class="btn ghost" href="tel:+420272769777">tel: +420 272 769 777</a>
 </div></div></section>
 </main>
-<footer class="footer" id="kontakt">
+<footer class="footer" id="kontakt-paticka">
 <div class="wrap cols">
 <div>
 <h3>Adresa</h3>
@@ -213,7 +200,13 @@ fax: +420 272 769 392<br>
 <a href="gdpr.html">Informace o zpracování osobních údajů</a>
 </div></div>
 </footer>
-<div class="callbar"><a href="tel:+420721014610">Zavolat</a><a href="index.html#objednavka" style="background:#15151A">Objednat se</a></div>
+<div class="legend-box" role="region" aria-label="Legenda ukázky">
+<b>Ukázka nového webu</b>
+<span class="k1">■ černě: původní text z autovalmont.cz</span><br>
+<span class="k2">■ modře kurzívou: doplněný návrh textu</span>
+<button type="button" id="toggle-add">Skrýt doplněný text</button>
+</div>
+<div class="callbar"><a href="tel:+420721014610">Zavolat</a><a href="kontakt.html#objednavka" style="background:#15151A">Objednat se</a></div>
 <script src="js/main.js"></script>
 </body>
 </html>
