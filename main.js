@@ -1,4 +1,12 @@
 (function () {
+  // legend toggle (demo mode)
+  var lb=document.getElementById('toggle-add');
+  if(lb){
+    try{if(localStorage.getItem('onlyOrig')==='1'){document.body.classList.add('only-orig');}}catch(e){}
+    var sync=function(){var on=document.body.classList.contains('only-orig');lb.textContent=on?'Zobrazit doplněný text':'Skrýt doplněný text';};
+    sync();
+    lb.addEventListener('click',function(){document.body.classList.toggle('only-orig');sync();try{localStorage.setItem('onlyOrig',document.body.classList.contains('only-orig')?'1':'0');}catch(e){}});
+  }
   // mobile menu
   var btn = document.querySelector('.nav-toggle');
   var nav = document.getElementById('nav');
